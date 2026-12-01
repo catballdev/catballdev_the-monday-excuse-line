@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
+"""Copy the single-line entry (line.txt) into the configured output dir.
+
+This module is intentionally tiny and deterministic: it reads line.txt
+relative to the script and writes it verbatim to entry.txt in the
+MAKEFUN_OUTPUT_DIR (or /output)."""
+
 from pathlib import Path
 import os
+
 
 def main():
     # Read the entry line relative to this file
